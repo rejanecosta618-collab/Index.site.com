@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Index | Login/Cadastro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+  <!-- Login -->
+  <div id="loginDiv">
+    <h2 class="logo">Index</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Senha">
+    <button id="loginBtn">Entrar</button>
+    <p>Não tem conta? <span id="toSignup">Cadastre-se</span></p>
+  </div>
+
+  <!-- Cadastro -->
+  <div id="signupDiv" style="display:none;">
+    <h2 class="logo">Index</h2>
+    <input type="text" id="signupName" placeholder="Nome completo">
+    <input type="email" id="signupEmail" placeholder="Email">
+    <input type="password" id="signupPassword" placeholder="Senha">
+    <input type="text" id="signupUsername" placeholder="Username">
+    <button id="generateAnonUsername">Gerar Usuário Anônimo</button>
+    <button id="signupBtn">Cadastrar</button>
+    <p>Já tem conta? <span id="toLogin">Login</span></p>
+  </div>
+
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>
